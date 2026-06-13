@@ -1,0 +1,9 @@
+
+.hero{
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085');
+background-size:cover;
+padding:120px 0;
+}
+.card{transition:.3s}
+.card:hover{transform:translateY(-5px)}
+.product-img{height:220px;object-fit:cover}
